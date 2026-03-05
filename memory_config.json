@@ -1,0 +1,13 @@
+{
+  "long_term_memory": true,
+  "auto_clean": {
+    "daily_summary": true,
+    "monthly_clean_invalid": true,
+    "keep_valid_days": 365
+  },
+  "group_memory_db": "https://wecom.djqf.co/health/chat?session=agent%3Amain%3Amain",
+  "token_opt": {
+    "auto_match_model": true,
+    "max_token_efficiency": true
+  }
+}
